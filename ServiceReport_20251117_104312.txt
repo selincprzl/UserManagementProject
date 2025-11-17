@@ -1,0 +1,144 @@
+﻿
+ServiceName                    CPU      MemoryMB ProcessId
+-----------                    ---      -------- ---------
+WinDefend                                    290      6272
+MSSQLSERVER                                125,4      5744
+MSSQL$MSSQLSERVER01                       124,72      5728
+MSSQL$MSSQLSERVER02                        109,3      5720
+HpTouchpointAnalyticsService                53,7      2440
+WSearch                                    53,03      6748
+SQLTELEMETRY$MSSQLSERVER01                 40,79      6280
+SQLTELEMETRY$MSSQLSERVER02                  40,7      6192
+SQLTELEMETRY                               40,61      5464
+DiagTrack                                  40,04      5264
+igccservice                                38,38      5436
+XTU3SERVICE                                 37,6      6240
+ClickToRunSvc                              36,66      5288
+DcomLaunch                                 36,62       920
+SystemEventsBroker                         36,62       920
+BrokerInfrastructure                       36,62       920
+Power                                      36,62       920
+PlugPlay                                   36,62       920
+DPS                                        33,26      5256
+WpnUserService_94af0           2,328125     30,5      8424
+HotKeyServiceUWP                           28,62      4280
+InstallService                             25,07      7000
+KeyIso                                     24,93       788
+VaultSvc                                    24,9       788
+SamSs                                       24,9       788
+UsoSvc                                     24,66      1384
+UserDataSvc_94af0              0,59375     22,58     11148
+UnistoreSvc_94af0              0,59375     22,58     11148
+PimIndexMaintenanceSvc_94af0   0,5625      22,58     11148
+OneSyncSvc_94af0               0,5625      22,58     11148
+WlanSvc                                    21,87      4768
+cbdhsvc_94af0                  3,46875     21,77      9536
+DoSvc                                      21,52     11252
+CDPUserSvc_94af0               7,96875        21      8216
+LicenseManager                             20,82      8384
+Winmgmt                                    20,44      2180
+WpnService                                 20,06      6232
+StateRepository                            19,27      2392
+CryptSvc                                   17,34      2500
+FontCache3.0.0.0                           16,87      8388
+BFE                                        16,63      5072
+mpssvc                                     16,63      5072
+SecurityHealthService                      15,59      7848
+Schedule                                   15,43      1956
+Audiosrv                                    15,3      4260
+EventLog                                   15,18      1388
+RpcSs                                      15,13       548
+RpcEptMapper                               15,13       548
+CDPSvc                                     15,08      6688
+TokenBroker                                14,59      8608
+HPSysInfoCap                               14,25      2188
+TermService                                14,08      1136
+ProfSvc                                    13,59      2108
+SysMain                                    13,52      3728
+bthserv                                     12,7      1228
+PcaSvc                                     12,66      4700
+Spooler                                     12,6      4988
+HPAppHelperCap                             12,28      2144
+ShellHWDetection                           11,91      4832
+HPAudioAnalytics                           11,85      8576
+NlaSvc                                     11,68      2624
+SEMgrSvc                                   11,55      1924
+RasMan                                     11,52      7100
+camsvc                                     11,52     10984
+WMIRegistrationService                      11,5      6264
+SECOMNService                              11,48      5996
+LanWlanWwanSwitchingServiceUWP             11,38      6528
+TimeBrokerSvc                               11,2      1300
+StorSvc                                    11,04     11808
+WbioSrvc                                   10,46      8364
+RtkAudioUniversalService                   10,46      5912
+netprofm                                   10,37      2992
+WwanSvc                                    10,35      5556
+Wcmsvc                                     10,24      4440
+LSM                                        10,16       784
+WdNisSvc                                   10,11     10884
+iphlpsvc                                    10,1      5504
+BthAvctpSvc                                10,02      1220
+NcbService                                 10,01      1292
+DusmSvc                                     9,95      4416
+LanmanServer                                9,82      4520
+HPNetworkCap                                9,69      2160
+wscsvc                                      9,64      2772
+UserManager                                 9,58      2404
+Appinfo                                     9,33      6200
+DsSvc                                       8,97      1572
+SessionEnv                                  8,69      3132
+BTAGService                                 8,56      1160
+wcncsvc                                     8,55      3488
+nsi                                         8,53      1824
+Eaphost                                     8,39      7220
+nvsvc                                       8,37      3584
+SSDPSRV                                     8,36      1588
+DisplayEnhancementService                   8,31      1464
+HPDiagsCap                                  8,27      2152
+PhoneSvc                                    8,27      7152
+SENS                                        8,24      1760
+Dnscache                                     8,2      4420
+FontCache                                   8,18      3268
+igfxCUIService2.0.0.0                       7,96      1948
+SynTPEnhService                              7,9      3520
+DevQueryBroker                              7,88      9524
+RmSvc                                       7,61      3972
+AudioEndpointBuilder                        7,59      3884
+Stereo Service                              7,57      3592
+LanmanWorkstation                           7,57      2676
+gpsvc                                       7,43       900
+BluetoothUserService_94af0     0,515625     7,34      8240
+UmRdpService                                7,17      2716
+TabletInputService                          7,14      9180
+SQLWriter                                   7,12      4764
+EventSystem                                 7,08      1580
+Dhcp                                        7,07      1992
+WinHttpAutoProxySvc                         6,96      4672
+SgrmBroker                                   6,9      4856
+DeviceAssociationService                    6,82      2700
+FMAPOService                                 6,7      5272
+DispBrokerDesktopSvc                        6,49      2708
+Browser                                     6,48      4776
+cplspcon                                    6,48      1444
+HPPrintScanDoctorService                    6,48      5376
+W32Time                                      6,4      1840
+CertPropSvc                                 6,38      2960
+WdiSystemHost                               6,36     11780
+RstMwService                                6,36      5824
+cphs                                        6,26      1772
+SstpSvc                                     5,89      5792
+uhssvc                                      5,73      1044
+jhi_service                                 5,62      5512
+CoreMessagingRegistrar                      5,54      2096
+esifsvc                                     5,46      5428
+Themes                                      5,39      3736
+AzureAttestService                          5,38      5244
+lmhosts                                     5,16      1832
+TrkWks                                      5,12      6216
+WdiServiceHost                              4,97      5340
+Net Driver HPZ12                            4,77      5700
+Pml Driver HPZ12                            4,76      5800
+ibtsiva                                     4,56      5392
+
+

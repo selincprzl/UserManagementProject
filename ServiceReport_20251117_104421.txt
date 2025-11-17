@@ -1,0 +1,10 @@
+﻿
+ServiceName                  CPU MemoryMB ProcessId
+-----------                  --- -------- ---------
+WinDefend                          285,23      6272
+MSSQLSERVER                         125,4      5744
+MSSQL$MSSQLSERVER01                124,68      5728
+MSSQL$MSSQLSERVER02                109,92      5720
+HpTouchpointAnalyticsService        53,66      2440
+
+
