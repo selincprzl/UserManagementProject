@@ -7,21 +7,34 @@ if (-not $Global:Users) {
 }
 
 # ======================================================
-# NEW-USER  (Advanced ADD-USER)
+# NEW-USER  (Advanced ADD-USER with interactive prompts)
 # ======================================================
 function New-User {
     [CmdletBinding()]
     param(
-        [Parameter(Mandatory)]
+        [Parameter(Mandatory=$false)]
         [ValidateNotNullOrEmpty()]
         [string]$Name,
 
-        [Parameter(Mandatory)]
+        [Parameter(Mandatory=$false)]
         [ValidateRange(1,120)]
         [int]$Age
     )
 
-    # Already exists?
+    # Ask for Name interactively if not provided
+    if (-not $Name) {
+        $Name = Read-Host "Enter Name"
+    }
+
+    # Ask for Age interactively if not provided
+    if (-not $Age) {
+        $Age = Read-Host "Enter Age"
+        if ($Age -lt 1 -or $Age -gt 120) {
+            throw "Age must be between 1 and 120."
+        }
+    }
+
+    # Check if user already exists
     if ($Global:Users.Name -contains $Name) {
         throw "User '$Name' already exists."
     }
@@ -32,13 +45,12 @@ function New-User {
     }
 
     $Global:Users += $user
-
-    Write-Verbose "Created user '$Name'."
+    Write-Verbose "User '$Name' created."
     return $user
 }
 
 # ======================================================
-# GET-USER  (Supports pipeline + wildcard + arrays)
+# GET-USER (supports pipeline + wildcard + arrays)
 # ======================================================
 function Get-User {
     [CmdletBinding()]
@@ -52,8 +64,7 @@ function Get-User {
             foreach ($n in $Name) {
                 $Global:Users | Where-Object { $_.Name -like $n }
             }
-        }
-        else {
+        } else {
             $Global:Users
         }
     }
@@ -61,7 +72,6 @@ function Get-User {
 
 # ======================================================
 # SET-USER  (Advanced UPDATE)
-# Supports: pipeline objects OR -Name parameter
 # ======================================================
 function Set-User {
     [CmdletBinding()]
@@ -75,7 +85,6 @@ function Set-User {
     )
 
     process {
-        # if it came from pipeline
         if ($_ -and $_.Name) {
             $Name = $_.Name
         }
@@ -87,7 +96,7 @@ function Set-User {
             return
         }
 
-        Write-Verbose "Changing age for '$Name' from $($user.Age) to $Age."
+        Write-Verbose "Updating user '$Name' age to $Age."
         $user.Age = $Age
 
         return $user
@@ -96,7 +105,7 @@ function Set-User {
 
 # ======================================================
 # REMOVE-USER
-# Supports -WhatIf / -Confirm / pipeline / multiple names
+# Supports Confirm/WhatIf + pipeline
 # ======================================================
 function Remove-User {
     [CmdletBinding(SupportsShouldProcess)]
@@ -134,12 +143,11 @@ function Export-Users {
     }
 
     $Global:Users | ConvertTo-Json -Depth 5 | Set-Content $Path
-
-    Write-Verbose "Exported all users to '$Path'"
+    Write-Verbose "Exported users to '$Path'"
 }
 
 # ======================================================
-# IMPORT-USERS  ← JSON (MERGE MODE)
+# IMPORT-USERS  ← JSON (MERGE)
 # ======================================================
 function Import-Users {
     [CmdletBinding()]
@@ -157,8 +165,7 @@ function Import-Users {
     foreach ($user in $importedUsers) {
         if ($Global:Users.Name -contains $user.Name) {
             Write-Verbose "Skipping existing user '$($user.Name)'"
-        }
-        else {
+        } else {
             Write-Verbose "Importing user '$($user.Name)'"
             $Global:Users += $user
         }
