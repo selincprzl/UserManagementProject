@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "PowerShell: Run with Bypass",
+            "type": "PowerShell",
+            "request": "launch",
+            "script": "${file}",
+            "cwd": "${fileDirname}",
+            "args": [
+                "-ExecutionPolicy",
+                "Bypass"
+            ]
+        }
+    ]
+}
